@@ -25,4 +25,6 @@ app.use("/api_ai/image_edit", imageEditRoute);
 app.use("/api_ai/style_transfer", styleTransferRoute);
 
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => console.log(`🚀 API berjalan di port ${PORT}`));
+app.listen(PORT, () => {
+  console.log(`🚀 API berjalan di port ${PORT}`);
+});
